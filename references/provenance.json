@@ -1,0 +1,40 @@
+{
+  "candidateId": "f72970c0-5f89-431a-be9e-e51f59938120",
+  "projectId": "ds-recollia-design-system",
+  "runId": "6e5ee80f-898c-4a16-951d-74be149515f5",
+  "conversationId": "22ac8a38-7a0b-456f-9407-91bb1a878bd1",
+  "provenance": {
+    "summary": "Detected from README.md, SKILL.md, ui_kits/app/README.md, context/source-context.md after a successful run.",
+    "detectedAt": 1781040350451
+  },
+  "sourceRefs": [
+    {
+      "kind": "file",
+      "value": "README.md",
+      "label": "README.md",
+      "size": 6968,
+      "copied": true
+    },
+    {
+      "kind": "file",
+      "value": "SKILL.md",
+      "label": "SKILL.md",
+      "size": 4166,
+      "copied": true
+    },
+    {
+      "kind": "file",
+      "value": "ui_kits/app/README.md",
+      "label": "ui_kits/app/README.md",
+      "size": 2947,
+      "copied": true
+    },
+    {
+      "kind": "file",
+      "value": "context/source-context.md",
+      "label": "context/source-context.md",
+      "size": 14149,
+      "copied": true
+    }
+  ]
+}
